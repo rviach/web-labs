@@ -1,28 +1,18 @@
-# Резюме: Раделицький В'ячеслав, КБ-206
+# Веб-технології: лабораторні роботи (КБ-206)
 
-Лабораторні роботи №2–5 з дисципліни «Технології вебпрограмування», варіант 21.
+Студент: Раделицький В'ячеслав, варіант 21.
 
-- `index.html`, `styles.css`, `script.js`: статичний сайт.
-- `lab_2_react/`: той самий сайт на React, Vite і Tailwind CSS.
+Кожна лабораторна в своїй папці. Звіт лежить у `lab_N/report/`.
 
-## Запуск
+| Лаба | Папка | Що там | Звіт |
+|---|---|---|---|
+| ЛР1 | `lab_1/` | Безпека в інтернеті, шлях запиту браузера (коду немає) | `lab_1/report/` |
+| ЛР2 | `lab_2/` | HTML-резюме (`index.html`) і React-застосунок (`lab_2_react/`) | `lab_2/report/` |
+| ЛР3 | `lab_3/` | CSS (`styles.css`, стилі в HTML) і Tailwind у React | `lab_3/report/` |
+| ЛР4 | `lab_4/` | JavaScript: localStorage, fetch, модальна форма, хуки React | `lab_4/report/` |
+| ЛР5 | `lab_5/` | Розгортання на Vercel (статичний сайт і React) | `lab_5/report/` |
+| ЛР6 | `lab_6/` | Сервер на Node.js (Fastify), форма і збереження даних | `lab_6/report/` |
 
-```bash
-# статичний сайт
-python3 -m http.server 8080      # http://localhost:8080
+Частину коду написано з допомогою Claude Code. Опис використання є в кожному звіті.
 
-# React
-cd lab_2_react
-npm install
-npm run dev                      # http://localhost:5173
-npm run build                    # збірка в dist/
-```
-
-## Розгортання на Vercel
-
-| Проєкт | Root Directory | Framework Preset | Build Command | Output Directory |
-|---|---|---|---|---|
-| Статичний сайт | `./` | Other | немає | немає |
-| React | `lab_2_react` | Vite | `npm run build` | `dist` |
-
-Частину коду написано з допомогою Claude Code.
+Папки `lab_2`, `lab_3`, `lab_4` містять знімки репозиторію на момент здачі відповідної лаби. Історія коммітів зберігається в цьому репозиторії.

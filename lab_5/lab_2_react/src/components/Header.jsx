@@ -18,7 +18,6 @@ function Header({ name, role, theme, onToggleTheme }) {
         <a href="#experience" className="text-teal-200 hover:text-white hover:underline">Досвід</a>
         <a href="#education" className="text-teal-200 hover:text-white hover:underline">Освіта</a>
         <a href="#reviews" className="text-teal-200 hover:text-white hover:underline">Відгуки</a>
-        <a href="#contacts" className="text-teal-200 hover:text-white hover:underline">Контакти</a>
       </nav>
     </header>
   );

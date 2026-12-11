@@ -55,7 +55,7 @@ main {
 }
 
 /* --- Селектори ID --- */
-#about, #reviews, #contacts {
+#about, #reviews {
   grid-column: 1 / -1;
 }
 

@@ -71,7 +71,6 @@ setTimeout(() => {
   if (!sessionStorage.getItem(DISMISSED_KEY)) openModal();
 }, SHOW_AFTER_MS);
 
-document.getElementById('feedback-open').addEventListener('click', openModal);
 document.getElementById('feedback-close').addEventListener('click', closeModal);
 
 // 4. Тема: з 07:00 до 21:00 денна, в інший час нічна; кнопка перемикає вручну

@@ -6,7 +6,6 @@ function Header({ name, role }) {
       <nav className="mt-3 flex gap-4 text-sm">
         <a href="#experience" className="text-blue-200 hover:text-white hover:underline">Досвід</a>
         <a href="#education" className="text-blue-200 hover:text-white hover:underline">Освіта</a>
-        <a href="#contacts" className="text-blue-200 hover:text-white hover:underline">Контакти</a>
       </nav>
     </header>
   );

@@ -4,7 +4,7 @@ function Header({ name, role }) {
       <h1>{name}</h1>
       <p>{role}</p>
       <nav>
-        <a href="#experience">Досвід</a> | <a href="#education">Освіта</a> | <a href="#contacts">Контакти</a>
+        <a href="#experience">Досвід</a> | <a href="#education">Освіта</a>
       </nav>
     </header>
   );
